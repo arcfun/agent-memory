@@ -1,0 +1,34 @@
+{
+  "vector_rag": {
+    "recall@k": 0.90625,
+    "mrr": 0.5541666666666667,
+    "evidence_accuracy": 0.0,
+    "latency_ms": 0.24001249948923942,
+    "storage_bytes": 7044.0,
+    "auditability": 0.0
+  },
+  "hierarchical_memory": {
+    "recall@k": 0.8125,
+    "mrr": 0.4791666666666667,
+    "evidence_accuracy": 0.0,
+    "latency_ms": 0.2447875003781519,
+    "storage_bytes": 7044.0,
+    "auditability": 0.0
+  },
+  "graph_memory": {
+    "recall@k": 0.625,
+    "mrr": 0.425,
+    "evidence_accuracy": 0.0,
+    "latency_ms": 0.15181562503130408,
+    "storage_bytes": 7044.0,
+    "auditability": 0.0
+  },
+  "amfs": {
+    "recall@k": 0.6875,
+    "mrr": 0.4552083333333333,
+    "evidence_accuracy": 1.0,
+    "latency_ms": 2.800406249207299,
+    "storage_bytes": 325481.0,
+    "auditability": 1.0
+  }
+}

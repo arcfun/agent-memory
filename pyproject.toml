@@ -1,0 +1,11 @@
+[project]
+name = "agent-memory-fs"
+version = "0.1.0"
+description = "CPU-first prototype for Agent Memory File System and AgentMemFS-Bench."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
